@@ -1,0 +1,142 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    background-color: #eef3f8;
+    padding: 15px;
+}
+
+.khung3 {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    padding: 20px 20px 15px 20px;
+    border-bottom: 2px solid #1668C1;
+}
+
+header h1 {
+    color: #1668C1;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.khung2 {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    min-height: 100vh;
+}
+
+nav {
+    background-color: #f4f7fa;
+    padding: 15px 20px;
+    border-right: 1px solid #e2e8f0;
+}
+
+nav .menu {
+    font-size: 11px;
+    font-weight: bold;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    margin-bottom: 8px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1668C1;
+    font-size: 13px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+section.catgory {
+    margin-bottom: 25px;
+}
+
+.hidden-category {
+    display: none;
+}
+
+.categoryy {
+    background-color: #1668C1;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 7px 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+
+.back-top {
+    text-align: right;
+    margin-top: -5px;
+}
+
+.back-top a {
+    color: #1668C1;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.back-top a:hover {
+    text-decoration: underline;
+}
+section h2 {
+    background-color: #1668C1;
+    color: #ffffff;
+}
+section article h3 {
+    color: #1668C1;
+}
+article img {
+    width: 140px;
+    height: 100px;
+    flex-shrink: 0;
+}
+article {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+article:not(:last-of-type) {
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #dcdcdc;
+}
+.page-wrapper {
+    max-width: 1140px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
