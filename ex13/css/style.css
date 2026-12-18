@@ -1,0 +1,119 @@
+:root {
+  --color-bg-page: #f0f2f5;
+  --color-bg-clock: #000000;
+  --color-bg-card: #FFFFFF;
+  --color-text-greeting: #C62828;
+  --color-shadow: rgba(0, 0, 0, 0.12);
+  --font-serif: "Times New Roman", Times, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-page: #141619;
+    --color-bg-card: #22252a;
+    --color-text-greeting: #ef5350;
+    --color-shadow: rgba(0, 0, 0, 0.45);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: var(--color-bg-page);
+  font-family: var(--font-serif);
+}
+
+.clock-app {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--color-bg-page);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px var(--color-shadow);
+}
+
+.clock-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 24px 16px;
+  background-color: var(--color-bg-clock);
+  border-radius: 12px;
+}
+
+.digit-img {
+  width: 44px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+}
+
+.colon-img {
+  width: 20px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+  transition: opacity 0.2s ease;
+}
+
+.colon-hidden {
+  opacity: 0.2;
+}
+
+.greeting-box {
+  padding: 18px 20px;
+  background-color: var(--color-bg-card);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+.greeting-text {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-text-greeting);
+  line-height: 1.2;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .clock-app {
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .clock-display {
+    padding: 18px 10px;
+    gap: 4px;
+  }
+
+  .digit-img {
+    width: 32px;
+    height: 48px;
+  }
+
+  .colon-img {
+    width: 14px;
+    height: 48px;
+  }
+
+  .greeting-text {
+    font-size: 26px;
+  }
+}

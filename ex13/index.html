@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng đồng hồ số điện tử thời gian thực hiển thị bằng ảnh LED 7 thanh và lời chào theo giờ hệ thống.">
+  <title>Bài 13 - Đồng hồ số điện tử thời gian thực</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="clock-app" aria-label="Đồng hồ số điện tử thời gian thực">
+    <section class="clock-display" aria-label="Thời gian hiện tại" aria-live="off">
+      <img id="hour-tens" class="digit-img" src="images/00.gif" alt="Chữ số hàng chục của giờ" width="44" height="64">
+      <img id="hour-ones" class="digit-img" src="images/00.gif" alt="Chữ số hàng đơn vị của giờ" width="44" height="64">
+      <img id="colon-one" class="colon-img" src="images/haicham.gif" alt="Dấu hai chấm" width="20" height="64">
+      <img id="minute-tens" class="digit-img" src="images/00.gif" alt="Chữ số hàng chục của phút" width="44" height="64">
+      <img id="minute-ones" class="digit-img" src="images/00.gif" alt="Chữ số hàng đơn vị của phút" width="44" height="64">
+      <img id="colon-two" class="colon-img" src="images/haicham.gif" alt="Dấu hai chấm" width="20" height="64">
+      <img id="second-tens" class="digit-img" src="images/00.gif" alt="Chữ số hàng chục của giây" width="44" height="64">
+      <img id="second-ones" class="digit-img" src="images/00.gif" alt="Chữ số hàng đơn vị của giây" width="44" height="64">
+    </section>
+
+    <section class="greeting-box" aria-live="polite">
+      <p id="greeting-message" class="greeting-text">Chào buổi sáng</p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
