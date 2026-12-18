@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng kiểm tra dữ liệu biểu mẫu đăng ký tài khoản bằng JavaScript (Form Validation) với phản hồi trực quan.">
+  <title>Bài 17 - Kiểm tra dữ liệu biểu mẫu (Form Validation)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page-container">
+    <form class="the-dk" id="register-form" novalidate aria-label="Biểu mẫu đăng ký tài khoản">
+      <header class="form-header">
+        <h1>Đăng ký tài khoản</h1>
+        <p class="form-subtitle">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <div class="form-group">
+        <label for="fullname">Họ và tên</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="Nguyễn Văn An"
+          autocomplete="name"
+        >
+        <div class="tb" id="tb-fullname" aria-live="polite"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="an.nv@tlu.edu.vn"
+          autocomplete="email"
+        >
+        <div class="tb" id="tb-email" aria-live="polite"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Mật khẩu</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Ít nhất 6 ký tự"
+          autocomplete="new-password"
+        >
+        <div class="tb" id="tb-password" aria-live="polite"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="confirm-password">Xác nhận mật khẩu</label>
+        <input
+          type="password"
+          id="confirm-password"
+          name="confirm-password"
+          placeholder="Nhập lại mật khẩu"
+          autocomplete="new-password"
+        >
+        <div class="tb" id="tb-confirm-password" aria-live="polite"></div>
+      </div>
+
+      <button type="submit" class="submit-btn">Đăng ký</button>
+      <div class="form-result" id="form-result" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
