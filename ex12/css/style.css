@@ -1,0 +1,185 @@
+:root {
+  --color-red: #C62828;
+  --color-blue: #1565C0;
+  --color-btn-bg: #4f636e;
+  --color-btn-hover: #3b4c55;
+  --color-bg-card: rgba(255, 255, 255, 0.94);
+  --color-bg-sheet: #FFFFFF;
+  --color-border-sheet: #cccccc;
+  --color-text-dark: #222222;
+  --color-shadow: rgba(0, 0, 0, 0.12);
+  --color-body-fallback: #f0f2f5;
+--font-serif: "Times New Roman", Times, serif;
+  --font-sans: "Segoe UI", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-card: rgba(30, 32, 36, 0.95);
+    --color-bg-sheet: #25282e;
+    --color-border-sheet: #444952;
+    --color-text-dark: #e6e8ec;
+    --color-body-fallback: #141619;
+    --color-shadow: rgba(0, 0, 0, 0.45);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: var(--font-sans);
+  color: var(--color-text-dark);
+  background-color: var(--color-body-fallback);
+  background-image: url("../images/nen.gif");
+  background-repeat: repeat;
+}
+
+.calendar-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  background-color: var(--color-bg-card);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px var(--color-shadow);
+}
+
+.calendar-sheet {
+  padding: 20px 16px;
+  background-color: var(--color-bg-sheet);
+  border: 1px solid var(--color-border-sheet);
+  border-radius: 6px;
+  text-align: center;
+  font-family: var(--font-serif);
+}
+
+.calendar-year {
+  font-size: 14px;
+  color: var(--color-red);
+  margin-bottom: 4px;
+}
+
+.calendar-month {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-blue);
+  margin-bottom: 6px;
+}
+
+.calendar-day {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-red);
+  margin-bottom: 6px;
+}
+
+.calendar-weekday {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-blue);
+}
+
+.greeting-text {
+  margin: 16px 0;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--color-red);
+}
+
+.lookup-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 12px;
+  border: 2px solid var(--color-blue);
+  border-radius: 8px;
+  background-color: var(--color-bg-sheet);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+.input-group input {
+  width: 100%;
+  padding: 6px 4px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--color-text-dark);
+  background-color: var(--color-bg-sheet);
+  border: 1px solid var(--color-border-sheet);
+  border-radius: 4px;
+}
+
+.submit-btn {
+  padding: 8px 14px;
+  min-width: 58px;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--color-btn-bg);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--color-btn-hover);
+  transform: translateY(-1px);
+}
+
+.error-message {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-red);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .calendar-card {
+    padding: 16px;
+  }
+
+  .calendar-day {
+    font-size: 44px;
+  }
+
+  .lookup-form {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 10px;
+  }
+}
