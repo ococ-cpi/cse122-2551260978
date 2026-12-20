@@ -1,0 +1,195 @@
+:root {
+  --color-primary: #C62828;
+  --color-primary-dark: #8E0000;
+  --color-topic-bg: #ffe082;
+  --color-bg-page: #f4f4f4;
+  --color-bg-card: #ffffff;
+  --color-border: #e5e7eb;
+  --color-text-main: #222222;
+  --color-text-light: #ffffff;
+  --font-sans: "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-page);
+  color: var(--color-text-main);
+  line-height: 1.5;
+}
+
+.portal-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 200px 1fr 200px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+}
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 24px;
+  background-color: var(--color-primary);
+  background-image: linear-gradient(rgba(198, 40, 40, 0.85), rgba(198, 40, 40, 0.85)), url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--color-text-light);
+}
+
+.banner-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.banner-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--color-primary), var(--color-primary-dark));
+  padding: 14px 0;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.menu-list a {
+  display: block;
+  padding: 10px 16px;
+  color: var(--color-text-light);
+  text-decoration: none;
+  font-size: 13px;
+  transition: background-color 0.2s ease;
+}
+
+.menu-list a:hover,
+.menu-list a:focus {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.main-content {
+  grid-area: main;
+  background-color: var(--color-bg-card);
+  padding: 20px 24px;
+}
+
+.content-title {
+  color: var(--color-primary);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.topic-bar {
+  background-color: var(--color-topic-bg);
+  color: var(--color-text-main);
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.exercise-card {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  background-color: var(--color-bg-card);
+}
+
+.exercise-lead {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.exercise-body {
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.qc {
+  grid-area: qc;
+  background-color: var(--color-bg-card);
+  border-left: 1px solid var(--color-border);
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ad-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  border: 1px solid var(--color-border);
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .portal-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .banner {
+    padding: 12px 16px;
+  }
+
+  .banner-title {
+    font-size: 17px;
+  }
+
+  .menu {
+    padding: 8px 0;
+  }
+
+  .menu-list {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .menu-list li {
+    border-bottom: none;
+  }
+
+  .main-content {
+    padding: 16px;
+  }
+
+  .qc {
+    border-left: none;
+    border-top: 1px solid var(--color-border);
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .ad-image {
+    max-width: 48%;
+  }
+}
